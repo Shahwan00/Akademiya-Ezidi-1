@@ -15,9 +15,8 @@ html{scroll-behavior:smooth}
 body{
   margin:0;color:var(--white);font-family:Tahoma,Arial,sans-serif;
   background:
-    radial-gradient(ellipse at 50% 12%,#07559b 0,transparent 34%),
-    radial-gradient(ellipse at 0% 50%,#073d78 0,transparent 38%),
-    radial-gradient(ellipse at 100% 70%,#073d78 0,transparent 35%),
+    linear-gradient(180deg,rgba(2,10,27,.84),rgba(2,17,42,.91) 48%,rgba(2,10,27,.88)),
+    url("https://upload.wikimedia.org/wikipedia/commons/f/ff/View_of_Shrines_of_Sheikh_Adi%2C_Sheikh_Hassan%2C_and_Sheikh_Bakr_at_the_Yezidi_holy_site_of_Lalish_in_Kurdistan_Region.jpg") center 35% / cover fixed,
     linear-gradient(155deg,#020b1d,#031b3d 55%,#020b1c);
   min-height:100vh;overflow-x:hidden;
 }
@@ -184,9 +183,9 @@ h2{font-size:1.35rem;margin:20px 0 12px;color:#fff}
 .hero{
   min-height:520px;
   background:
-    linear-gradient(90deg,rgba(2,12,30,.12) 0%,rgba(2,15,37,.62) 31%,rgba(2,16,40,.94) 56%,rgba(2,15,37,.84) 100%),
-    radial-gradient(ellipse at 53% 34%,#075a9c88 0,transparent 42%),
-    linear-gradient(180deg,#03152b 0%,#031b3b 80%,#03152f 100%);
+    linear-gradient(90deg,rgba(2,12,30,.28) 0%,rgba(2,15,37,.78) 38%,rgba(2,16,40,.91) 70%,rgba(2,15,37,.82) 100%),
+    radial-gradient(ellipse at 53% 34%,#075a9c66 0,transparent 42%),
+    linear-gradient(180deg,rgba(3,21,43,.78),rgba(3,27,59,.86) 80%,rgba(3,21,47,.9));
 }
 .shrine-photo{
   position:absolute;left:0;bottom:0;width:40%;height:100%;
@@ -201,7 +200,13 @@ h2{font-size:1.35rem;margin:20px 0 12px;color:#fff}
   padding:0;background:#fff;border-radius:13px;
   border:3px solid #18cfff;box-shadow:0 0 0 5px #ffffff12,0 0 30px #00cfffaa;
 }
-.flag-label{top:146px}
+.flag-label{
+  top:156px;right:28px;display:block;
+  padding:7px 13px;border:1px solid #d6b64e;border-radius:20px;
+  color:#ffe27a;background:rgba(2,18,42,.9);
+  font-size:.88rem;font-weight:bold;letter-spacing:.2px;
+  text-shadow:0 0 9px #ffc400;box-shadow:0 0 14px #00bfff55;
+}
 .hero:after{
   bottom:-112px;height:190px;border-width:3px;
   border-color:#08cfff transparent transparent;
@@ -233,7 +238,7 @@ h2{font-size:1.35rem;margin:20px 0 12px;color:#fff}
     mask-image:linear-gradient(90deg,#000 0%,transparent 100%);
   }
   .flag{width:112px;height:80px;top:17px;right:12px;padding:0;background:#fff}
-  .flag-label{display:none}
+  .flag-label{display:block;top:101px;right:12px;font-size:.76rem;padding:5px 9px}
   .hero .pill{left:12px;right:auto;transform:none;font-size:.78rem;padding:9px 12px}
   .logo{width:165px;height:165px;margin-top:0}
   .wave{height:65px}
