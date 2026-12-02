@@ -179,27 +179,72 @@ h2{font-size:1.35rem;margin:20px 0 12px;color:#fff}
  .wave{height:60px}
 }
 
+
+/* Photographic reference treatment: real Lalish shrine photo, complete flag */
+.hero{
+  min-height:520px;
+  background:
+    linear-gradient(90deg,rgba(2,12,30,.12) 0%,rgba(2,15,37,.62) 31%,rgba(2,16,40,.94) 56%,rgba(2,15,37,.84) 100%),
+    radial-gradient(ellipse at 53% 34%,#075a9c88 0,transparent 42%),
+    linear-gradient(180deg,#03152b 0%,#031b3b 80%,#03152f 100%);
+}
+.shrine-photo{
+  position:absolute;left:0;bottom:0;width:36%;height:100%;
+  object-fit:cover;object-position:48% center;
+  opacity:.88;filter:brightness(.68) saturate(.88) contrast(1.08);
+  -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 56%,transparent 100%);
+  mask-image:linear-gradient(90deg,#000 0%,#000 56%,transparent 100%);
+  z-index:1;pointer-events:none;
+}
+.flag{
+  width:168px;height:112px;object-fit:contain;object-position:center;
+  padding:4px;background:rgba(3,19,43,.9);border-radius:16px;
+  border:3px solid #18cfff;box-shadow:0 0 0 5px #ffffff12,0 0 30px #00cfffaa;
+}
+.flag-label{top:146px}
+.hero:after{
+  bottom:-112px;height:190px;border-width:3px;
+  border-color:#08cfff transparent transparent;
+  filter:drop-shadow(0 0 9px #00cfff);
+}
+.wave{
+  height:105px;margin:0 -2vw;opacity:1;
+  background:
+    radial-gradient(ellipse at 12% 125%,transparent 48%,#e6b83d 49%,transparent 50%),
+    radial-gradient(ellipse at 82% -22%,transparent 48%,#00cfff 49%,transparent 50%),
+    linear-gradient(169deg,transparent 45%,#00cfff 46%,transparent 47%),
+    linear-gradient(8deg,transparent 54%,#e6b83d 55%,transparent 56%);
+  filter:drop-shadow(0 0 8px #00bfff);
+}
+.photo-credit{
+  display:block;margin-top:8px;font-size:.72rem;color:#91a9c9;opacity:.85;
+}
+.photo-credit a{color:#8edfff;text-decoration:underline}
+@media(max-width:850px){
+  .flag{width:142px;height:96px}
+  .flag-label{top:132px}
+}
+@media(max-width:580px){
+  .hero{min-height:0;padding:105px 14px 48px}
+  .shrine-photo{
+    width:55%;height:44%;bottom:0;opacity:.42;
+    object-position:center 42%;
+    -webkit-mask-image:linear-gradient(90deg,#000 0%,transparent 100%);
+    mask-image:linear-gradient(90deg,#000 0%,transparent 100%);
+  }
+  .flag{width:104px;height:72px;top:17px;right:12px;padding:3px}
+  .flag-label{display:none}
+  .hero .pill{left:12px;right:auto;transform:none;font-size:.78rem;padding:9px 12px}
+  .logo{width:165px;height:165px;margin-top:0}
+  .wave{height:65px}
+}
+
 </style>
 </head>
 <body>
 <div class="page">
   <header class="hero">
-    <svg class="shrine-art" viewBox="0 0 240 320" aria-hidden="true">
-      <defs><linearGradient id="stone" x2="0" y2="1"><stop stop-color="#c5a16c"/><stop offset="1" stop-color="#253b59"/></linearGradient></defs>
-      <path d="M22 310h190l-16-18H42z" fill="#152d4b"/>
-      <path d="M55 292V205h122v87z" fill="url(#stone)" stroke="#d3b17a" stroke-width="3"/>
-      <path d="M70 205L115 20l48 185z" fill="url(#stone)" stroke="#e1bd7c" stroke-width="4"/>
-      <path d="M115 20v-12l5 12" fill="none" stroke="#f4d18a" stroke-width="3"/>
-      <path d="M91 292v-64q24-42 48 0v64" fill="#071b35" stroke="#d7b77d" stroke-width="4"/>
-      <path d="M55 220h122M63 245h106M63 270h106" stroke="#e2c18a" stroke-width="4" opacity=".65"/>
-      <path d="M35 292q-8-35 12-55q-4 27 9 55M184 292q22-38 9-65q-16 30-10 65" fill="#173c53"/>
-    </svg>
-    <svg class="ribbon-art" viewBox="0 0 320 180" aria-hidden="true">
-      <path d="M-10 40C90 5 160 110 340 25" fill="none" stroke="#e51b35" stroke-width="28"/>
-      <path d="M-10 68C100 28 185 132 340 54" fill="none" stroke="#f4f4f4" stroke-width="23"/>
-      <path d="M-10 94C105 58 205 150 340 82" fill="none" stroke="#e5b638" stroke-width="22"/>
-      <path d="M-10 120C115 85 220 170 340 110" fill="none" stroke="#0a65a7" stroke-width="12"/>
-    </svg>
+    <img class="shrine-photo" src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Spires_for_shrines_of_Sheikh_Hassan_and_Sheikh_Adi_at_the_Yezidi_holy_site_of_Lalish_in_the_Kurdistan_Region.jpg" alt="صورة فوتوغرافية حقيقية لمزارات لالش الإيزيدية" loading="eager">
     <div class="pill">✦ بوابة المشاريع والتطبيقات</div>
     <img class="flag" src="./ezidikhan-flag.jpg" alt="علم إيزيدخان">
     <div class="flag-label">علم إيزيدخان</div>
@@ -264,7 +309,7 @@ h2{font-size:1.35rem;margin:20px 0 12px;color:#fff}
   <div class="wave"></div>
   <footer class="footer">
     <div class="footer-brand"><img class="footer-logo" src="./peacock-logo.jpg" alt=""><span>Akademiya Ezidi</span></div>
-    <span class="copyright">© 2026 جميع الحقوق محفوظة</span>
+    <span class="copyright">© 2026 جميع الحقوق محفوظة</span><small class="photo-credit">صورة مزارات لالش: Levi Clancy — <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></small>
   </footer>
 </div>
 </body>
