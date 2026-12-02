@@ -137,11 +137,69 @@ h2{font-size:1.35rem;margin:20px 0 12px;color:#fff}
   .card,.card:nth-child(4),.card:nth-child(5){grid-column:auto;min-height:285px}
   .footer-brand{font-size:1rem}.footer .copyright{display:block;margin:12px 0 0;padding:0;border:0}
 }
+
+/* Reference-layout refinements */
+.hero{min-height:500px;padding-top:24px;padding-bottom:58px;border-radius:0 0 34px 34px}
+.hero .pill{position:absolute;top:28px;left:28px;right:auto;align-self:auto;z-index:4}
+.logo{width:225px;height:225px;margin-top:8px;margin-bottom:4px}
+.flag{top:28px;right:28px;width:145px;height:88px}
+.flag-label{top:122px;right:28px}
+.intro{max-width:680px;font-size:1.16rem;line-height:1.9}
+.cards{direction:ltr;gap:22px;padding-top:5px}
+.card{direction:rtl;text-align:right;min-height:350px;padding:22px 20px}
+.card:nth-child(4){grid-column:2/span 2}
+.card:nth-child(5){grid-column:4/span 2}
+.footer{padding-top:30px;padding-bottom:65px}
+.wave{height:90px;margin:0 -2vw;position:relative;
+  background:
+    radial-gradient(ellipse at 18% 120%,transparent 48%,#03c9ff 49%,transparent 50%),
+    radial-gradient(ellipse at 82% -20%,transparent 48%,#e6b83d 49%,transparent 50%),
+    linear-gradient(165deg,transparent 45%,#00cfff 46%,transparent 47%),
+    linear-gradient(8deg,transparent 54%,#e6b83d 55%,transparent 56%);
+  filter:drop-shadow(0 0 8px #00bfff)}
+.shrine-art{position:absolute;left:0;bottom:40px;width:230px;height:310px;opacity:.72;z-index:0;pointer-events:none;filter:drop-shadow(0 0 15px #168dcb)}
+.ribbon-art{position:absolute;right:-20px;top:170px;width:310px;height:180px;opacity:.95;pointer-events:none}
+.hero>*:not(.shrine-art):not(.ribbon-art){z-index:2}
+@media(max-width:850px){
+ .hero .pill{left:18px;right:auto}
+ .cards{direction:ltr}
+ .card,.card:nth-child(4),.card:nth-child(5){grid-column:auto}
+}
+@media(max-width:580px){
+ .hero{min-height:0;padding:105px 14px 48px}
+ .hero .pill{top:20px;left:50%;right:auto;transform:translateX(-50%);white-space:nowrap}
+ .flag{position:absolute;top:18px;right:12px;width:78px;height:48px;margin:0}
+ .flag-label{display:none}
+ .logo{width:165px;height:165px;margin-top:0}
+ .shrine-art{width:125px;height:175px;bottom:18px;opacity:.34}
+ .ribbon-art{width:140px;height:90px;top:165px;opacity:.5}
+ .intro{font-size:.98rem}
+ .cards{grid-template-columns:1fr}
+ .card,.card:nth-child(4),.card:nth-child(5){grid-column:auto;min-height:285px}
+ .wave{height:60px}
+}
+
 </style>
 </head>
 <body>
 <div class="page">
   <header class="hero">
+    <svg class="shrine-art" viewBox="0 0 240 320" aria-hidden="true">
+      <defs><linearGradient id="stone" x2="0" y2="1"><stop stop-color="#c5a16c"/><stop offset="1" stop-color="#253b59"/></linearGradient></defs>
+      <path d="M22 310h190l-16-18H42z" fill="#152d4b"/>
+      <path d="M55 292V205h122v87z" fill="url(#stone)" stroke="#d3b17a" stroke-width="3"/>
+      <path d="M70 205L115 20l48 185z" fill="url(#stone)" stroke="#e1bd7c" stroke-width="4"/>
+      <path d="M115 20v-12l5 12" fill="none" stroke="#f4d18a" stroke-width="3"/>
+      <path d="M91 292v-64q24-42 48 0v64" fill="#071b35" stroke="#d7b77d" stroke-width="4"/>
+      <path d="M55 220h122M63 245h106M63 270h106" stroke="#e2c18a" stroke-width="4" opacity=".65"/>
+      <path d="M35 292q-8-35 12-55q-4 27 9 55M184 292q22-38 9-65q-16 30-10 65" fill="#173c53"/>
+    </svg>
+    <svg class="ribbon-art" viewBox="0 0 320 180" aria-hidden="true">
+      <path d="M-10 40C90 5 160 110 340 25" fill="none" stroke="#e51b35" stroke-width="28"/>
+      <path d="M-10 68C100 28 185 132 340 54" fill="none" stroke="#f4f4f4" stroke-width="23"/>
+      <path d="M-10 94C105 58 205 150 340 82" fill="none" stroke="#e5b638" stroke-width="22"/>
+      <path d="M-10 120C115 85 220 170 340 110" fill="none" stroke="#0a65a7" stroke-width="12"/>
+    </svg>
     <div class="pill">✦ بوابة المشاريع والتطبيقات</div>
     <img class="flag" src="./ezidikhan-flag.jpg" alt="علم إيزيدخان">
     <div class="flag-label">علم إيزيدخان</div>
